@@ -1,1 +1,1 @@
-[Introduction](https://github.com/google/datacommons/wiki/Introduction-to-Data-Commons)
+Add an introduction to Datacommons
